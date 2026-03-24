@@ -1,0 +1,142 @@
+   body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background:#111;
+    color:rgb(41, 5, 245);
+}
+header {
+    background:#efedf3;
+    padding:20px;
+    text-align:center;
+}
+
+.logo {
+    width:80px;
+
+}
+
+nav  {
+    background:#030306;
+    padding:10px;
+    text-align:center;
+}
+
+nav a {
+    color:rgb(30, 38, 255);
+    margin:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section { 
+    padding:40px;
+}
+
+.son { 
+    background:#040404;
+    padding:20Px;
+    margin:20px 0;
+    border-radius:10px;
+}
+
+footer { 
+    background:#0cf98a;
+    text-align:center;
+    padding:20px
+}
+.accueil { 
+    text-align: center;
+    color: gold;
+    font-family: 'Arial', sans-serif;
+    margin: 50px 20px;
+ }
+ .btn-accueil  {  
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #ff0000;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+   }
+   .accueil p {
+    opacity: 0;
+    animation: fadeIn 2s forwards;
+    }
+    @keyframes fadeIn {
+        to { opacity: 1;  }
+     }   
+     
+     .menu {
+          text-align: center;
+          background: #111;
+          padding: 15px;
+         } 
+         .menu a {
+             display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #ff0000;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+   }
+          
+          /* Effet quand la souris passe dessus */
+          .menu a:hover {
+            background: gold;
+            color: black;
+            transform: scale(1.1);
+           }   
+            
+
+/*Mode sombre par défaut 🌙 */
+body { 
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: rgb(57, 6, 242);
+    transition: 0.3s;
+
+ }
+ /*Mode claire ☀️ */
+ .light-mode {
+    background: rgb(15, 14, 14);
+    color: black;
+}   
+.commentaire {
+    background: #111111;
+    color: white;
+    padding: 40px;
+    text-align: center;
+  } 
+  input, textarea, select    {
+    width: 80%;
+    margin: 10px;
+    padding: 12px 25px;
+    border-radius: 5px;
+    border: none;
+     text-align: center;
+  }
+  button  {
+    background: red;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+
+.video-containe {
+    position: relative;
+    width: 100%;
+    max-width: 700px; /* largeurmax du pc */
+    margin: 0 auto;
+   }
+   .video-container iframe  {
+    width: 100%;
+    height: 315px; /* ou calc(100% * 9/16) pour garder le ratio 16:9 */
+     }
+     
